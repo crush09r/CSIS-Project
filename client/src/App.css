@@ -1,0 +1,173 @@
+h2 {
+  margin-top: 0;
+  font-size: 21px;
+}
+/* HEADER */
+.header {
+  margin-bottom: 25px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 32px;
+  color: #91614b;
+}
+
+/* BOOKLIST */
+
+.books-section {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+  margin-bottom: 24px;
+}
+.books-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+/* ADDBOOK FORM */
+.add-section {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+}
+.form {
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+input,
+select {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  border: 1px solid lightgray;
+  border-radius: 5px;
+  margin: 5px 0;
+}
+
+.owned-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.owned-check input {
+  width: auto;
+  margin: 0;
+}
+
+.form button {
+  display: block;
+  margin: 15px auto;
+}
+/* FILTER BUTTON */
+.filter {
+  display: flex;
+  gap: 8px;
+}
+
+/* Filter BUTTON */
+.filter button.active {
+  background: #817c37;
+  color: white;
+}
+
+button {
+  padding: 9px 16px;
+  border: none;
+  border-radius: 7px;
+  background: #e2e2d6;
+  color: #515028;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #817c37;
+  color: white;
+}
+
+.book-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+
+/* BOOK CARD */
+.book-card {
+  padding: 18px;
+  border: 2px solid #e1e5df;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.book-card h3 {
+  margin-top: 0;
+  color: #28513d;
+}
+
+.book-card p {
+  color: #000000;
+  font-size: 14px;
+}
+
+/* Owned/NotOwned */
+.badge {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.owned {
+  background: #dceee2;
+  color: #28513d;
+}
+
+.notowned {
+  background: #fff0d8;
+  color: #8a6410;
+}
+
+.empty {
+  color: #718078;
+  margin-top: 20px;
+}
+
+/* Delete BUTTON */
+.delete-btn {
+  margin-top: 12px;
+  background: white;
+  color: #a63428;
+  border: 1px solid #e2b8b3;
+}
+
+.delete-btn:hover {
+  background: #fae2de;
+  color: #a63428;
+}
+
+/* Button DIV */
+.btn-div {
+  padding: 10px;
+  display: block;
+}
+
+/* FOOTER */
+.footer {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  margin-top: 20px;
+  color: #91614b;
+}
